@@ -47,5 +47,5 @@ Multi-page website for a shisha rental business.
 
 ## Contact
 
-- Email: teuemail@email.com   
+- Email: madebyjota@outlook.com   
 - Linkedin: (https://www.linkedin.com/in/jocielrafael/)
