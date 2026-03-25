@@ -1,16 +1,51 @@
-## Hi there 👋
+# Jociel Rafael
 
-<!--
-**jocielrafael/jocielrafael** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Developer & IT Technician  
+Focused on building functional web systems using PHP, MySQL and JavaScript
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I develop real-world web applications with practical use cases.  
+Strong focus on functionality, database integration and system logic.
+
+---
+
+## Tech Stack
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+
+**Backend**
+- PHP
+
+**Database**
+- MySQL
+
+---
+
+## Projects
+
+### Interprovincial Ticket Sales System
+Web system for managing and selling interprovincial transport tickets.
+
+- Status: Functional (local environment)
+- Tech: HTML, CSS, JavaScript, PHP, MySQL
+
+---
+
+### NoFly Shishas – Business Website
+Multi-page website for a shisha rental business.
+
+- Status: Functional (local environment)
+- Tech: HTML, CSS, JavaScript, PHP
+
+---
+
+## Contact
+
+- Email: teuemail@email.com   
+- Linkedin: (https://www.linkedin.com/in/jocielrafael/)
